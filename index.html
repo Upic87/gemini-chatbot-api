@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gemini AI Chatbot</title>
+    <!-- Simple nice font similar to image -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="chat-card">
+        <header class="chat-header">
+            <h2>Gemini AI Chatbot</h2>
+            <button class="theme-toggle">🌙</button>
+        </header>
+
+        <div class="chat-window">
+            <div class="chat-messages" id="chat-messages">
+                <div class="message bot">
+                    <div class="message-content">
+                        Halo! Saya chatbot AI Anda. Ada yang bisa saya bantu hari ini?
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <form class="chat-input-area" id="chat-form">
+            <input type="text" id="chat-input" placeholder="Type your message..." required autocomplete="off">
+            <button type="submit" id="send-btn">Send</button>
+        </form>
+    </div>
+
+    <!-- API Key Modal -->
+    <div id="settings-modal" class="modal hidden">
+        <div class="modal-content">
+            <h2>API Settings</h2>
+            <p style="margin-bottom:15px; color:#64748b; font-size:14px;">Diperlukan API Key Gemini untuk melanjutkan.
+            </p>
+            <input type="password" id="api-key-input" placeholder="Masukkan Gemini API Key">
+            <button type="button" id="save-settings-btn">Simpan</button>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
